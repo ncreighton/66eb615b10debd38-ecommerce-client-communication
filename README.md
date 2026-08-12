@@ -1,0 +1,2 @@
+# 66eb615b10debd38-ecommerce-client-communication
+The ecommerce tool you'd build yourself — if you had the time.  24/7 operation — runs on your server or scales to any hosting platform. Easy setup: invite → configure → active in under 10 minutes.  ## What's Included  - Ecommerce Client Communication Portal — fully configured and ready to use - Slash command interface for all major functions - Per-
